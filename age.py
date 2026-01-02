@@ -15,4 +15,4 @@ months=int(monthBorn)- currentMonth
 days=int(dayBorn)- currentDay
 hours=int(hourBorn)- currentHour
 minutes=int(minuteBorn)- currentMinute
-print("You are", abs(years), "years", abs(months), "months", abs(days), "days", abs(hours), "hours and", abs(minutes), "minutes old.")
+print("You are", abs(years), "years", abs(months), "months", abs(days), "days", abs(hours), "hours and", abs(minutes), "minutes old. Cool!")
